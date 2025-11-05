@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el Número</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <header>
+        <h1>Adivina el Número</h1>
+        <p>Estoy pensando en un número entre 1 y 100.</p>
+    </header>
+
+    <main>
+        <div class="guess-container">
+            <label for="guessInput">Introduce tu intento:</label>
+            <input type="number" id="guessInput" min="1" max="100">
+            <button id="checkButton">Adivinar</button>
+        </div>
+
+        <p id="message"></p>
+        <p>Intentos restantes: <span id="attempts">10</span></p>
+    </main>
+
+    <button id="resetButton" style="display:none;">Jugar de Nuevo</button>
+
+    <script src="script.js"></script> </body>
+</html>
